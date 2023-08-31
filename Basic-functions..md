@@ -2,6 +2,7 @@
 
 To use the `procprotect` package, you can import the necessary module in your script and use it like this:
 
+### Example
 ```python
 from procprotect.main import *        #- import Package
 
