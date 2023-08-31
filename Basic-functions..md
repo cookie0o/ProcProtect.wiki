@@ -47,8 +47,9 @@ if __name__ == "__main__":
 Custom Lists can be provided with this formatting
 ```
 # e.g
-x = ["0.0.0.0", "0.0.0.0"]
+your_list = ["0.0.0.0", "0.0.0.0"]
 ...
-        "knownIps": x,
-....
+        "knownIps": your_list,
+        "ProcessNames": None,
+...
 ```
