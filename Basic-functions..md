@@ -47,9 +47,13 @@ if __name__ == "__main__":
 Custom Lists can be provided with this formatting
 ```
 # e.g
-your_list = ["0.0.0.0", "0.0.0.0"]
+custom_ips = ["0.0.0.0", "0.0.0.0"]
+custom_process_names = ["vm.exe", "Vmbox.exe"]
+custom_window_names = ["x64_dbg", "debugger"]
 ...
-        "knownIps": your_list,
-        "ProcessNames": None,
+        "knownIps": custom_ips,
+        "ProcessNames": custom_process_names,
+        ...
+        "windowNames": custom_window_names,
 ...
 ```
