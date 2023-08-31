@@ -58,3 +58,15 @@ custom_window_names = ["x64_dbg", "debugger"]
         "windowNames": custom_window_names,
 ...
 ```
+
+***³:**
+Actions that will call when a check Returned True e.g. a debugger is detected
+Actions:
+```
+"exit" # will close the app
+
+# e.g
+...
+    detectionReaction = ["exit"],
+...
+```
